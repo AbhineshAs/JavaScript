@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="one" class="one ">ONE</h1>
+    <h1 id="twoo" class="one ">TWO</h1>
+    <h1 id="three" class="one ">THREE</h1>
+    <h1 id="four" class="one ">FOUR</h1>
+    <p class="one"></p>
+    <p class="one"></p>
+    <p></p>
+    <form action="" id="formData" class="form1">
+        <input type="text"  name="name" id="name1 " class="f1">
+        <input type="text" name="age" id=" age1" class="f1">
+        <input type="text" name="place" id="place1 " class="f1">
+        <select name="" id="" multiple>
+            <option value="" class="avl"></option>
+        </select>
+    </form>
+
+    <script>
+          //getElementById
+          let a= document.getElementById("one");
+          console.log(a);
+          //quereySelector
+          let b=document.querySelector(".one");
+          console.log(b);
+          //quereySelectorAll
+          let c=document.querySelectorAll(".one");
+          console.log(c)
+          //TagName
+          let d=document.getElementsByTagName("h1");
+          console.log(d);
+          //name
+          let e=document.getElementsByName("age");
+          console.log(e);
+          //className
+          let f=document.getElementsByClassName("one");
+          console.log(f);
+
+    </script>
+</body>
+</html>

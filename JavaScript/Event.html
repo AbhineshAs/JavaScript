@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .test
+    {
+        height: 200px;
+        width: 200px;
+        background-color: red;
+    }
+</style>
+<body>  
+    <div class="test" id="test">
+
+    </div>
+
+    <p id="display"></p>
+    <script>
+        const test=document.getElementById("test");
+        let display=document.getElementById("display");
+
+        console.log(test);
+        test.addEventListener('click',function()
+    {
+        console.log("Event working................");
+        test.style.backgroundColor="green";
+        display.innerText="click";
+    });
+
+    //doubleclick
+        test.addEventListener('dblclick',function()
+    {
+        console.log("Event working................");
+        test.style.backgroundColor="red";
+        display.innerText="double click";
+    });
+      //mouseleave
+        test.addEventListener('mouseleave',function()
+    {
+        console.log("Event working................");
+        test.style.backgroundColor="yellow";
+        display.innerText="mouse leave";
+    });
+    window.addEventListener('resize',()=>{
+        console.log("size : "+window.innerWidth);
+    })
+    </script>
+</body>
+</html>
